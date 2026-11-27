@@ -1,0 +1,19 @@
+# Barème de charge : unique source des JH par taille.
+# Le script en déduit les heures (jh × hours_per_day) ; la grille, le classement
+# et le rapport n'en reprennent aucune valeur.
+
+# Un jour-homme, en heures.
+hours_per_day = 8
+
+# Dans l'ordre d'affichage.
+[sizes.XS]
+jh = 0.25
+
+[sizes.S]
+jh = 0.5
+
+[sizes.XL]
+jh = 0.75
+
+[sizes.XXL]
+jh = 1.25

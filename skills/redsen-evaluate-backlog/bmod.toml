@@ -1,0 +1,8 @@
+[skill]
+bmod = "bmod-redsen"
+source = "github:redsentech/bmod-redsen/skills"
+
+# This skill's own needs, on top of the module's.
+required_skills = [
+  { skill = "bmad-agent-po", version = "6.13.0-next", source = "github:bmad-code-org/BMAD-METHOD/skills" },
+]

@@ -1,0 +1,13 @@
+# Everything true of the whole redsen module. Unknown keys and tables are ignored.
+
+[bmod]
+code = "redsen"
+version = "0.2.0"
+update_source = "github:redsentech/bmod-redsen/skills"
+skills = ["redsen-devops-synchro", "redsen-evaluate-backlog"]
+required_skills = [{ skill = "bmad", version = "6.13.0-next", source = "github:bmad-code-org/BMAD-METHOD/skills" }]
+pre_install_message = ""
+post_install_message = ""
+config_questions = [
+  { key = "devops_subject", prompt = "Sujet de l'e-mail de synchronisation RedSen (redsen-devops-synchro), par exemple synchro:<organisation>/<équipe>", default = "" },
+]

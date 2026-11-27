@@ -8,8 +8,28 @@ description: 'Exports ticket statuses to a RedSen email. Use when the user says 
 Prépare la synchronisation des epics et user stories de l'initiative BMad active.
 Le destinataire est `synchro-devops@redsen.ch` et le sujet est la valeur de
 `modules.redsen.devops_subject` dans la configuration BMad (question posée par
-`bmad setup redsen`, par exemple `synchro:<organisation>/<équipe>`) ; sans cette
-valeur, l'export échoue. Le corps contient uniquement le JSON, sans pièce jointe.
+`bmad setup redsen`) ; sans cette valeur, l'export échoue. Le corps contient
+uniquement le JSON, sans pièce jointe.
+
+## Structure du sujet
+
+```text
+synchro:<projet>/<équipe>
+```
+
+- `synchro:` : préfixe fixe, en minuscules, sans espace après les deux-points ;
+- `<projet>` : nom exact du projet Azure DevOps cible (`prj.exemple`) ;
+- `/` : séparateur, sans espace autour ;
+- `<équipe>` : nom exact de l'équipe Azure DevOps du projet, espaces compris
+  (l'équipe par défaut s'appelle `<projet> team`).
+
+Exemple : `synchro:prj.exemple/prj.exemple team`. Le sujet tient sur une ligne ;
+le script refuse une valeur vide ou sur plusieurs lignes, mais ne vérifie pas
+le format : une faute de frappe envoie la synchro vers le mauvais projet ou la
+mauvaise équipe.
+
+## Exécution
+
 Les données restent dans l'environnement client autorisé et l'utilisateur
 vérifie que le destinataire est autorisé avant l'envoi.
 

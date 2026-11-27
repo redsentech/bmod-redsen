@@ -18,3 +18,17 @@ npx skills add redsentech/bmod-redsen --skill bmod-redsen redsen-devops-synchro 
 ```
 
 Puis, dans l'agent : `bmad setup redsen`. La configuration demande le sujet de l'e-mail de synchronisation (`modules.redsen.devops_subject`).
+
+## Sujet de l'e-mail de synchronisation
+
+`redsen-devops-synchro` envoie la synchro avec le sujet défini dans `modules.redsen.devops_subject`, au format :
+
+```text
+synchro:<projet>/<équipe>
+```
+
+- `synchro:` : préfixe fixe, en minuscules, sans espace après les deux-points ;
+- `<projet>` : nom exact du projet Azure DevOps cible ;
+- `<équipe>` : nom exact de l'équipe Azure DevOps du projet, espaces compris (l'équipe par défaut s'appelle `<projet> team`).
+
+Exemple : `synchro:prj.exemple/prj.exemple team`.

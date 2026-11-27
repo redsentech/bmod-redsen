@@ -9,5 +9,5 @@ required_skills = [{ skill = "bmad", version = "6.13.0-next", source = "github:b
 pre_install_message = ""
 post_install_message = ""
 config_questions = [
-  { key = "devops_subject", prompt = "Sujet de l'e-mail de synchronisation RedSen (redsen-devops-synchro), par exemple synchro:<organisation>/<équipe>", default = "" },
+  { key = "devops_subject", prompt = "Sujet de l'e-mail de synchronisation RedSen (redsen-devops-synchro), au format synchro:<projet Azure DevOps>/<équipe Azure DevOps>, par exemple synchro:prj.exemple/prj.exemple team", default = "" },
 ]
